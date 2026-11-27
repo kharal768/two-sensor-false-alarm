@@ -1,0 +1,2 @@
+# No third-party Python dependencies. All calculations use the standard library.
+# Verification interpreter: CPython 3.12.14.
